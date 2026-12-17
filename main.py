@@ -44,4 +44,6 @@ print(gene_result)
 print('\n\n\n\n\n')
 #print lines for the expression stuff and drop the needless metadata
 expression_result = gene_result.drop(columns=['gene_id', 'RowID'])
-print(expression_result)
+#print out individual lines listing each expression value for the gene
+for index, row in expression_result.iterrows():
+    print(row)
